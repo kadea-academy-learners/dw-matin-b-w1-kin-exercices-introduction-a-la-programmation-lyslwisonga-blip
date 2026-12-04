@@ -34,12 +34,14 @@ NaN (Not-a-Number) est une valeur spéciale en JavaScript qui indique le résult
 **Mon test dans la console :**
 
 ```js
-// colle ici le test que tu as exécuté et le résultat obtenu
+Number('abc'); // NaN
+NaN === NaN; // false
+Number.isNaN(Number('abc')); // true
 ```
 
-**Source :** 
+**Source :MDN Web Docs — NaN et Number.isNaN()
 
-**IA utilisée ? (prompt + vérification sur MDN) :** non
+**IA utilisée ? (prompt + vérification sur MDN) :** oui
 
 ## F3 — Pair ou impair : le tirage des tickets
 
