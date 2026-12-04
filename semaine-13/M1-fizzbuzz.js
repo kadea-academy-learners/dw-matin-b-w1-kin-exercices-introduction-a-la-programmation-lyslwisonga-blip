@@ -20,4 +20,23 @@ Pourquoi FizzBuzz est-il célèbre dans les entretiens d'embauche de développeu
 
 // ✍️ Ton code ici 👇 (règles : const/let, ===, gabarits littéraux, fonctions fléchées, camelCase)
 
+// 3. L'ordre des conditions est important : il faut tester d'abord la condition
+// combinée (multiple de 3 ET de 5 -> MalewaWewa). Si on teste `i % 3 === 0` ou
+// `i % 5 === 0` en premier, un nombre comme 15 entrera dans la première branche
+// vraie et n'affichera jamais 'MalewaWewa'.
 
+const jouerFizzBuzzKinois = (limite) => {
+  for (let i = 1; i <= limite; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+      console.log('MalewaWewa');
+    } else if (i % 3 === 0) {
+      console.log('Malewa');
+    } else if (i % 5 === 0) {
+      console.log('Wewa');
+    } else {
+      console.log(`${i}`);
+    }
+  }
+};
+
+jouerFizzBuzzKinois(30);
